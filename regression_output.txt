@@ -1,0 +1,23 @@
+
+Call:
+lm(formula = price ~ engine_size + horsepower + curb_weight + 
+    age, data = auto_data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-6948.6 -1435.3    78.4  1540.3  7510.7 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 24908.4568   865.9807  28.763   <2e-16 ***
+engine_size  3003.5252   204.8176  14.664   <2e-16 ***
+horsepower     97.7672     2.5778  37.926   <2e-16 ***
+curb_weight    -1.8618     0.2001  -9.304   <2e-16 ***
+age          -985.4467    23.2634 -42.360   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 2207 on 495 degrees of freedom
+Multiple R-squared:  0.8782,	Adjusted R-squared:  0.8772 
+F-statistic:   892 on 4 and 495 DF,  p-value: < 2.2e-16
+
